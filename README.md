@@ -18,9 +18,9 @@
 
 <br><br>
 
-[![Portfolio](https://img.shields.io/badge/◆_Portfolio-7C3AED?style=for-the-badge&logoColor=white)](https://houssamjardini.cv/)
+[![Portfolio](https://img.shields.io/badge/◆_Portfolio-7C3AED?style=for-the-badge&logoColor=white)](https://houssamjardini.github.io/Portfolio/)
 &nbsp;&nbsp;
-[![LinkedIn](https://img.shields.io/badge/◆_LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jardini-houssam-116b762a7/)
+[![LinkedIn](https://img.shields.io/badge/◆_LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/houssam-jardini-116b762a7/)
 &nbsp;&nbsp;
 [![Email](https://img.shields.io/badge/◆_Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jardini.houssam@uit.ac.ma)
 &nbsp;&nbsp;
@@ -28,7 +28,7 @@
 
 <br>
 
-![Location](https://img.shields.io/badge/📍_Kenitra,_Morocco-1a1a2e?style=flat-square&labelColor=1a1a2e)
+![Location](https://img.shields.io/badge/📍_Morocco_·_open_to_relocation-1a1a2e?style=flat-square&labelColor=1a1a2e)
 
 <br><br><br>
 
@@ -40,17 +40,19 @@ class HoussamJardini:
 
     role       = "AI Engineer"
     degree     = "MSc · AI & Connected Objects"
-    location   = "Kenitra, Morocco"
+    location   = "Morocco · open to relocation"
     focus      = "Production ML Systems"
 
     domains    = [
+        "Document AI",
+        "LLMs",
         "Computer Vision",
         "Deep Learning",
         "Reinforcement Learning",
         "NLP"
     ]
 
-    achievement = "🏆 Boeing Innovation Prize — 1st / 234 teams nationwide"
+    achievement = "🏆 Boeing Innovation Prize — Injaz Al-Maghrib national final 2025 (21 finalist teams)"
 ```
 
 <br><br>
@@ -69,9 +71,58 @@ class HoussamJardini:
 
 <div align="center">
 
+### 🟣 DocStruct · Harmony Technology
+
+**99% valid JSON, 100% offline**
+
+</div>
+
+> Offline document AI on CPU-only machines with 8 GB of RAM: Docling + PaddleOCR, a local LLM with **JSON-Schema constrained decoding** (valid output from 34–54% to **99%**), **12 local LLMs benchmarked on 409 real invoices**, hardened FastAPI backend and React 19 interface.
+
+<br>
+
+<div align="center">
+
+![FastAPI](https://img.shields.io/badge/FastAPI-1a1a2e?style=flat-square&logo=fastapi&logoColor=A78BFA)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-1a1a2e?style=flat-square&logoColor=A78BFA)
+![Docling](https://img.shields.io/badge/Docling-1a1a2e?style=flat-square&logoColor=A78BFA)
+![React](https://img.shields.io/badge/React_19-1a1a2e?style=flat-square&logo=react&logoColor=A78BFA)
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### 🟣 Table-Structure Model
+
+**9.71M params, 5.5× smaller than TableFormer**
+
+</div>
+
+> Trained from scratch (image → OTSL → HTML, grammar-constrained decoding): **0.872 S-TEDS** on real scanned tables, within 0.016 of the 53M-parameter TableFormer. Written up as a Springer LNCS paper with my supervisors.
+
+<br>
+
+<div align="center">
+
+![PyTorch](https://img.shields.io/badge/PyTorch-1a1a2e?style=flat-square&logo=pytorch&logoColor=A78BFA)
+![Transformers](https://img.shields.io/badge/Transformers-1a1a2e?style=flat-square&logoColor=A78BFA)
+![Document AI](https://img.shields.io/badge/Document_AI-1a1a2e?style=flat-square&logoColor=A78BFA)
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
 ### 🟣 MotionSync
 
-**Boeing Innovation Prize** · *1st / 234 teams*
+**Boeing Innovation Prize** · *Injaz Al-Maghrib national final 2025*
 
 </div>
 
@@ -99,13 +150,13 @@ class HoussamJardini:
 
 </div>
 
-> End-to-end ML pipeline for football pitch analysis — Unity 3D synthetic data to YOLOv8 deployment. **10K labeled images in <10 min** across 28 classes.
+> End-to-end ML pipeline for football pitch analysis — Unity 3D synthetic data to YOLO segmentation. **10,000+ labelled images** across 28 classes.
 
 <br>
 
 <div align="center">
 
-![YOLOv8](https://img.shields.io/badge/YOLOv8-1a1a2e?style=flat-square&logoColor=A78BFA)
+![YOLO](https://img.shields.io/badge/YOLO-1a1a2e?style=flat-square&logoColor=A78BFA)
 ![Unity](https://img.shields.io/badge/Unity_3D-1a1a2e?style=flat-square&logo=unity&logoColor=A78BFA)
 ![Segmentation](https://img.shields.io/badge/Segmentation-1a1a2e?style=flat-square&logoColor=A78BFA)
 ![Pipeline](https://img.shields.io/badge/ML_Pipeline-1a1a2e?style=flat-square&logoColor=A78BFA)
@@ -114,56 +165,7 @@ class HoussamJardini:
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
 
-<div align="center">
-
-### 🟣 RL Robotic Arm
-
-**Emergent inverse kinematics**
-
-</div>
-
-> 4-DOF robotic arm learning 3D target reaching through pure RL — no explicit IK solvers. **70% success rate** with PPO across 36 parallel agents.
-
-<br>
-
-<div align="center">
-
-![ML-Agents](https://img.shields.io/badge/ML--Agents-1a1a2e?style=flat-square&logoColor=A78BFA)
-![PPO](https://img.shields.io/badge/PPO-1a1a2e?style=flat-square&logoColor=A78BFA)
-![GAIL](https://img.shields.io/badge/GAIL-1a1a2e?style=flat-square&logoColor=A78BFA)
-![ONNX](https://img.shields.io/badge/ONNX-1a1a2e?style=flat-square&logoColor=A78BFA)
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🟣 Darija Chatbot
-
-**Low-resource NLP**
-
-</div>
-
-> Custom LSTM chatbot for Moroccan Arabic dialect on proprietary scraped data. Full preprocessing pipeline. **182,944 params · 714KB**.
-
-<br>
-
-<div align="center">
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-1a1a2e?style=flat-square&logo=tensorflow&logoColor=A78BFA)
-![LSTM](https://img.shields.io/badge/LSTM-1a1a2e?style=flat-square&logoColor=A78BFA)
-![NLP](https://img.shields.io/badge/NLP-1a1a2e?style=flat-square&logoColor=A78BFA)
-![Scraping](https://img.shields.io/badge/Web_Scraping-1a1a2e?style=flat-square&logoColor=A78BFA)
-
-</div>
-
-</td>
-</tr>
 </table>
 
 <br><br>
@@ -229,7 +231,7 @@ class HoussamJardini:
 
 [![Email Me](https://img.shields.io/badge/jardini.houssam@uit.ac.ma-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jardini.houssam@uit.ac.ma)
 &nbsp;&nbsp;
-[![Portfolio](https://img.shields.io/badge/houssamjardini.cv-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://houssamjardini.cv/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://houssamjardini.github.io/Portfolio/)
 
 <br><br><br>
 
